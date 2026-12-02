@@ -43,7 +43,8 @@
   "price": 149.99,
   "stock": 37,
   "status": "ok"
-}3. Архитектура сбора и анализаTextMongoDB  →  Python collector (monitor.py)  →  metrics.csv  →  dashboard.py  →  charts/ + console SLI
+}3
+Архитектура сбора и анализаTextMongoDB  →  Python collector (monitor.py)  →  metrics.csv  →  dashboard.py  →  charts/ + console SLI
 Клиентский таймер (time.perf_counter) измеряет latency с точки зрения приложения.
 serverStatus и explain дают внутренние счётчики и план выполнения СУБД.
 Удаление ограничено документами с source: "lab14" — безопасно для учебной базы.
